@@ -9,6 +9,7 @@
 **Client**
 * Go to react js  directory using `cd reactjs/todo-list`
 * Build react js with `npm start`
+* _you see full code in : `reactjs/todo-list/src/App.js`_
 
 **Server**
 * Go to `reactjs` directory
