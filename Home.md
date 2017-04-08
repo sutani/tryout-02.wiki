@@ -3,8 +3,18 @@
 
 
 ## React Js
-### How to run
 
+
+### How to run
+**Client**
+* Go to react js  directory using `cd reactjs/todo-list`
+* Build react js with `npm start`
+
+**Server**
+* Go to `reactjs` directory
+* If you just clone this repository, you have to install all dependencies using `yarn install` or `npm install`
+* Run the server by executing `node server.js`
+ 
 ## Node Modules
 
 ## License
