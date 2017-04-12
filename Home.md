@@ -63,7 +63,7 @@ console.log('Server localhost :' + port);
 
 # How to run
 **Step1**
-* Create Module Native in `android/app/src/main/com/speechtotecxt/SpeechModule`
+* Create Module Native in `android/app/src/main/com/speechtotecxt/SpeechModule.java`
 ```
 package com.speechtotext;
 
@@ -144,7 +144,7 @@ public class SpeechModule extends ReactContextBaseJavaModule implements Activity
 }
 ```
 **Step2**
-* Create Speech Package in `android/app/src/main/com/speechtotecxt/Speechackage`
+* Create Speech Package in `android/app/src/main/com/speechtotecxt/Speechackage.java`
 ```
 package com.speechtotext;
 
@@ -179,13 +179,13 @@ public class SpeechPackage implements ReactPackage{
 ```
 
 **Step3**
-* Add New Package to `MainApplicatio.java`
+* Add New Package to `MainApplication.java`
 ```
  @Override
     protected List<ReactPackage> getPackages() {
       return Arrays.<ReactPackage>asList(
           new MainReactPackage(),
-          new SpeechPackage() // <------- insert new package
+          new SpeechPackage() // <------- _insert new package_
       );
     }
   };
