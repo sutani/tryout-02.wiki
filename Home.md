@@ -57,10 +57,8 @@ app.listen(port);
 console.log('Server localhost :' + port);
 ```
 ## Node Modules
-**Image1**
 ![](https://github.com/sutani/tryout-02/blob/master/NativeModule/layout.png)
 *
-**Image2**
 ![](https://github.com/sutani/tryout-02/blob/master/NativeModule/speech.png)
 ## License
 MIT
